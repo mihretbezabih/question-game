@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="icon.png">
+</head>
+<body>
+    <div class="container">
+
+        <div class="screen-active" id="start-screen"> 
+           <h1>Question time!</h1>
+           <p>Answer correctly</p>
+           <button id="start-button">Start Quiz</button>
+        </div>
+
+        <div class="screen-active" id="question-screen">
+            <div class="question-header">
+                <h2 id="question-title">Question goes here</h2>
+                <div class="question-info">
+                    <p>Question <span id="current-question">1</span> of <span id="total-question">5</span></p>
+                    <p>Score <span id="score-span">0</span></p>
+                </div>
+            </div>
+            <div class="answer-container" id="question-text">
+                <!-- Answer buttons will be generated here -->
+            </div>
+            <div class="progress-bar">
+                <div class="progress" id="progress-bar"></div>
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen-active">
+            <h2>Quiz Result</h2>
+            <div id="result-info">
+                <p>You scored <span id="final-score">0</span> out of <span id="max-score">5</span></p>
+                <div id="result-message">Good job</div>
+            </div>
+            <button id="restart-button">Restart Quiz</button>
+        </div>
+
+    </div>
+    <script src="webpage.js"></script>
+</body>
+</html>

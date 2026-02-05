@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+.screen{
+    display: none;
+    padding: 2rem;
+    text-align: center;
+}
+.screen.active{
+    display: block;
+}
+#start-screen h1{
+    color: blue;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+.question-header{
+    margin-bottom: 2rem;
+    
+}
+#question-text{
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #333;
+    line-height: 1.4;
+}
+.question-info{
+    display: flex;
+    color: #666;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+.answer-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+.answer-button{
+    padding: 1rem;
+    border: solid 2px aqua;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 0.3s;
+}
+.answer-button.correct{
+    background-color: #28a745;
+    color: darkgreen;
+    border-color: darkgreen;
+}
+.answer-button.wrong{
+    background-color: #dc3545;
+    color: darkred;
+    border-color: darkred;
+}
+.progress-bar{
+    height: 10px;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.progress{
+    height: 100%;
+    width: 0;
+    background-color: aqua;
+    transition: width 0.3s;
+}
+#result-screen {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+.result-info h1 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+.result-info p {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+#result-message {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    color: #555;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+button:hover {
+    background-color: #0056b3;
+}
+@media (max-width: 400px) {
+    .container {
+        width: 90%;
+        padding: 15px;
+    }
+    #question-text {
+        font-size: 1.2rem;
+    }
+    .answer-button {
+        font-size: 0.9rem;
+        padding: 0.8rem;
+    }
+    .screen {
+        padding: 1rem;
+    }
+    #start-screen h1 {
+        font-size: 2rem;
+    }
+    #question-text {
+        font-size: 1.2rem;
+    }
+    .answer-button {
+        font-size: 0.9rem;
+        padding: 0.8rem;
+    }
+    button{
+        font-size: 0.9rem;
+        padding: 8px 16px;
+    }
+
+}
+
+
+
